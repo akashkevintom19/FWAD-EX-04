@@ -31,6 +31,10 @@ PROGRAM
 
 OUTPUT
 
+<img width="1920" height="1080" alt="Screenshot (63)" src="https://github.com/user-attachments/assets/75b59b4c-753b-491f-9938-86a7acd20e29" />
+
+
+
 RESULT
 
 The program for creating slot timetable using basic HTML tags is executed successfully.
